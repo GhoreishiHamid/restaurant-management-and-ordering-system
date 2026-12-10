@@ -1,7 +1,9 @@
 <?php
 
+
 return [
 
+    
     /*
     |--------------------------------------------------------------------------
     | Application Name
@@ -13,6 +15,7 @@ return [
     |
     */
 
+    
     'name' => env('APP_NAME', 'Laravel'),
 
     /*
@@ -28,6 +31,7 @@ return [
 
     'env' => env('APP_ENV', 'production'),
 
+    
     /*
     |--------------------------------------------------------------------------
     | Application Debug Mode
@@ -39,8 +43,10 @@ return [
     |
     */
 
+    
     'debug' => (bool) env('APP_DEBUG', false),
 
+    
     /*
     |--------------------------------------------------------------------------
     | Application URL
@@ -52,8 +58,10 @@ return [
     |
     */
 
+    
     'url' => env('APP_URL', 'http://localhost'),
 
+    
     /*
     |--------------------------------------------------------------------------
     | Application Timezone
@@ -65,7 +73,9 @@ return [
     |
     */
 
+    
     'timezone' => 'UTC',
+    
 
     /*
     |--------------------------------------------------------------------------
@@ -95,6 +105,7 @@ return [
     |
     */
 
+    
     'cipher' => 'AES-256-CBC',
 
     'key' => env('APP_KEY'),
@@ -118,6 +129,7 @@ return [
     |
     */
 
+    
     'maintenance' => [
         'driver' => env('APP_MAINTENANCE_DRIVER', 'file'),
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
