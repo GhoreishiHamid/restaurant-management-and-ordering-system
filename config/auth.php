@@ -1,9 +1,12 @@
 <?php
 
+
 use App\Models\User;
+
 
 return [
 
+    
     /*
     |--------------------------------------------------------------------------
     | Authentication Defaults
@@ -61,6 +64,7 @@ return [
     |
     */
 
+    
     'providers' => [
         'users' => [
             'driver' => 'eloquent',
@@ -73,6 +77,7 @@ return [
         // ],
     ],
 
+    
     /*
     |--------------------------------------------------------------------------
     | Resetting Passwords
@@ -92,6 +97,7 @@ return [
     |
     */
 
+    
     'passwords' => [
         'users' => [
             'provider' => 'users',
